@@ -3,6 +3,7 @@
 *Simulated case for practice. All names, IPs, and logs are made up.*
 
 **Verdict:** True positive
+
 **Severity:** High
 
 ## Summary
