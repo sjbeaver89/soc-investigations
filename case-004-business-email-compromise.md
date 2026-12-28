@@ -13,19 +13,19 @@
 - The hacker also made a new rule to move any emails with the words "payment" or "bank" to the RSS Feeds folder.
 
 ## Evidence
-1. 8:51 phishing email from 'support@c0mpany-help[.]example' received
-2. 8:58 dwalsh clicked link in email
-3. 9:04 successful access from unknown device 198.51.100.140 ip address
-4. 9:11 new rule added to mailbox by 198.51.100.140 to move specific messages to RSS Feeds folder
-5. 9:26 email sent to kortiz to send payment to new account created by 198.51.100.140
-6. 10:05 kortiz responded that they will send payment at noon
+- 8:51 phishing email from 'support@c0mpany-help[.]example' received
+- 8:58 dwalsh clicked link in email
+- 9:04 successful access from unknown device 198.51.100.140 ip address
+- 9:11 new rule added to mailbox by 198.51.100.140 to move specific messages to RSS Feeds folder
+- 9:26 email sent to kortiz to send payment to new account created by 198.51.100.140
+- 10:05 kortiz responded that they will send payment at noon
 
 ## Response
-- Call kortiz to cancel payment
-- Reset the login and sign out of all sessions for dwalsh and tbrooks
-- Remove new email rule but leave the RSS Feeds folder for evidence
-- Remove phishing emails from inboxes
-- Escalate
+1. Call kortiz to cancel payment
+2. Reset the login and sign out of all sessions for dwalsh and tbrooks
+3. Remove new email rule but leave the RSS Feeds folder for evidence
+4. Remove phishing emails from inboxes
+5. Escalate
 
 ## Open Questions
 - Did jpark or mlee click the link too?
