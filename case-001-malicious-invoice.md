@@ -15,6 +15,15 @@ On Friday, rgomez opened an email attachment that looked like an invoice. Excel 
 - Fri 16:44: Scheduled task created to run it daily at 03:00
 - Mon 03:00: Program ran, and PC-14 began contacting 203.0.113.99 every 60 seconds while the office was empty
 
+## MITRE ATT&CK
+| What happened | Technique | ID |
+|---|---|---|
+| Fake invoice sent by email | Spearphishing Attachment | T1566.001 |
+| rgomez opened the file | Malicious File | T1204.002 |
+| Excel started PowerShell | PowerShell | T1059.001 |
+| PowerShell downloaded the program | Ingress Tool Transfer | T1105 |
+| Set to run daily at 03:00 | Scheduled Task | T1053.005 |
+
 ## Response
 1. Isolate PC-14, but leave it powered on
 2. Save evidence
